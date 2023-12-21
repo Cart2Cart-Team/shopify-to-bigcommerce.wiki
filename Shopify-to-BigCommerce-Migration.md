@@ -1,0 +1,46 @@
+Migrating from **Shopify to BigCommerce** can be a streamlined and efficient process with the assistance of the [Cart2Cart](https://www.shopping-cart-migration.com/shopping-cart-migration-options/2813-shopify-to-bigcommerce-migration) Shopping Cart Migration service. This service allows you to transfer your online store's data from Shopify to BigCommerce with minimal developer involvement. The migration setup is quick, taking as little as 5 minutes, and ensures that your Shopify store remains fully operational during the transition. Cart2Cart enables you to seamlessly transfer various data entities from your existing Shopify store, including products, orders, customers, and more, to your new BigCommerce store in a fully automated manner.
+
+## What Data Can be Migrated?
+Cart2Cart supports the migration of several data entities from your current Shopify store to your new BigCommerce store:
+
+* Products (ID, Title, Description, Images, Price, Inventory, Variants, SKU, Weight, Categories, Tags, Tax Information, URL, Metafields).
+* Product Reviews (Review Text, Review Date, Reviewer Name, Rating, Product).
+* Product Categories (Name, Description, Images, SEO Meta Title, SEO Meta Description).
+* Customers (Customer Information, Billing and Shipping Addresses, Email, Passwords, Customer Groups).
+* Orders (ID, Order Date, Status, Order Products, Product Price, Quantity, Subtotal Price, Tax Price, Shipping Price, Total Price, Order Comments, Customer Information).
+* Coupons and Discounts (Coupon Code, Type, Discount Amount).
+* Taxes (Tax Class, Taxes).
+* Shipping Methods and Shipping Costs.
+For a comprehensive list of transferable entities, please consult the [Cart2Cart](https://www.shopping-cart-migration.com/) website.
+
+## What Are the Additional Migration Options?
+Users can choose extra migration options to make the replatforming process even more seamless:
+
+* Clear current data on the Target Store before Migration.
+* Migrate customer passwords.
+* Create 301 redirects on your BigCommerce store after migration.
+* Preserve order IDs on the Target Store.
+* Change products' quantities to a specified value on the Target Store.
+* Migrate images from product descriptions, category descriptions, and blog posts descriptions.
+## Migrating from Shopify to BigCommerce in Simple Steps
+
+* Configure Your Source and Target Carts: Connect your Shopify and BigCommerce stores by providing their access info in the Migration Wizard.
+
+* Choose Data Entities & Extra Migration Options: Select the data types or move all the store’s data to the desired platform. Also, take advantage of the additional migration options to ease the switching process.
+
+* Start Free Demo to see how Cart2Cart works. Transfer a limited number of products in 15 minutes to check that the transfer works as you envisaged.
+
+* Launch the Full Migration to start the Shopify database transfer to your new BigCommerce store.
+
+You can find more information and a detailed guide on migrating from Shopify to BigCommerce on the [Cart2Cart](https://www.shopping-cart-migration.com/) website.
+
+## Why Choose Cart2Cart for Your Shopify to BigCommerce Migration?
+Here are some compelling reasons to consider Cart2Cart for your migration:
+
+* A simple 4-step migration process that saves you time and effort.
+* No store’s downtime. Your current Shopify store will remain active during the replatforming process.
+* Fast and secure data transfer with 128-bit SSL encryption and HTTPS protocol.
+* 24/7 customer support via live chat, phone, or ticket assistance.
+* Flexible pricing policy based on the amount of data you move to the new BigCommerce store and the additional options you select.
+* Free demo available. Move a limited number of data from your current Shopify store to BigCommerce store in just 30 minutes with no risk involved and no credit card required.
+* Extensive FAQ section that provides answers to the most common questions concerning Shopify migration.
